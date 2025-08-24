@@ -1,0 +1,82 @@
+# =============================================================================
+# 🚨 SECURITY - NEVER COMMIT THESE FILES
+# =============================================================================
+
+# Environment variables with API keys
+.env
+.env.local
+.env.production
+.env.staging
+
+# Configuration files with API keys
+config.py
+config_local.py
+secrets.py
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# =============================================================================
+# ✅ SAFE TO COMMIT
+# =============================================================================
+# .env.example (or env_example.txt)
+# config_example.py
+# README files
+# Source code
+# Tests

@@ -1,0 +1,67 @@
+{
+  "recent_queries": [
+    {
+      "timestamp": "2025-08-23T19:00:36.544248",
+      "query": "What\u2019s new with AMD?\n",
+      "entities": [
+        "AMD"
+      ],
+      "topics": [],
+      "response_summary": "\ud83d\udd0d **Executive Summary:**\nAMD has been mentioned in recent news alongside Nvidia regarding the granting of new export licenses to China by the Trump administration. Additionally, Minisforum has teased ..."
+    },
+    {
+      "timestamp": "2025-08-23T19:04:40.566155",
+      "query": "What\u2019s new with AMD?\n\n",
+      "entities": [
+        "AMD"
+      ],
+      "topics": [],
+      "response_summary": "\ud83d\udd0d **Executive Summary:**\nAMD has been granted new export licenses by the Trump administration to export H20 GPU chips to China. Additionally, Minisforum has introduced the MS-S1 Max Mini AI Workstatio...",
+      "product_details": {
+        "product_names": [
+          "Executive Summary",
+          "Trump",
+          "China",
+          "Additionally",
+          "Minisforum",
+          "Max Mini",
+          "Workstatio"
+        ],
+        "architectures": [],
+        "specifications": [],
+        "use_cases": []
+      }
+    },
+    {
+      "timestamp": "2025-08-23T19:14:04.079892",
+      "query": "What\u2019s new with AMD?",
+      "entities": [
+        "AMD"
+      ],
+      "topics": [],
+      "response_summary": "\ud83d\udd0d **Executive Summary:**\nAMD, alongside Nvidia, has received new export licenses from the Trump administration to export H20 GPU chips to China. Additionally, Minisforum has introduced the AMD Strix H...",
+      "product_details": {
+        "product_names": [
+          "Executive Summary",
+          "Nvidia",
+          "Trump",
+          "China",
+          "Additionally",
+          "Minisforum",
+          "Strix"
+        ],
+        "architectures": [],
+        "specifications": [],
+        "use_cases": []
+      }
+    }
+  ],
+  "interests": {
+    "companies": [
+      "AMD"
+    ],
+    "topics": [],
+    "query_patterns": []
+  },
+  "last_updated": "2025-08-23T19:14:04.079899"
+}
